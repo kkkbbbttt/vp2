@@ -1,14 +1,14 @@
 # V2Ray Config Update Summary
-Generated on: 2026-12-25 23:42:54 UTC
+Generated on: 2026-12-26 04:49:35 UTC
 
 ## Configuration Statistics
-- Total configurations: 5924
+- Total configurations: 5609
 - Protocol breakdown:
   - hy2: 12 configs
-  - ss: 3069 configs
-  - trojan: 13 configs
-  - vless: 1711 configs
-  - vmess: 1109 configs
+  - ss: 3009 configs
+  - trojan: 161 configs
+  - vless: 1534 configs
+  - vmess: 883 configs
 
 ## Performance
 - Processing time: ~14 seconds (Go implementation)
